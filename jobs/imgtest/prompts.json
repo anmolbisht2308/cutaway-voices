@@ -1,0 +1,22 @@
+{
+ "style": "flat 2D cartoon illustration, Indian comic book style, clean bold black ink outlines, soft cel shading, warm muted color palette, detailed background, high quality, no text",
+ "w": 1344,
+ "h": 768,
+ "items": [
+  {
+   "id": "T01",
+   "seed": 1,
+   "p": "a 29-year-old Indian man with short wavy black hair, light stubble and a thin moustache, wearing a mustard-yellow t-shirt and a dark green apron stands proudly beside a small white mini truck converted into a food truck, painted orange and teal, with a large side serving window and a striped awning, evening street in Gurugram, string lights, office workers queueing, steam rising, wide shot"
+  },
+  {
+   "id": "T02",
+   "seed": 2,
+   "p": "a 29-year-old Indian man with short wavy black hair, light stubble and a thin moustache, wearing a mustard-yellow t-shirt and a dark green apron sits in the dim truck at night counting rupee notes with a worried face, small lamp, close-up"
+  },
+  {
+   "id": "T03",
+   "seed": 3,
+   "p": "a busy fabrication workshop, welders cutting a large window into the side of a small white mini truck, sparks flying, a 29-year-old Indian man with short wavy black hair, light stubble and a thin moustache, wearing a mustard-yellow t-shirt watching excitedly"
+  }
+ ]
+}
