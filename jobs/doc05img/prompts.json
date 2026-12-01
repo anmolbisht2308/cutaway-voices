@@ -1,0 +1,107 @@
+{
+ "style": "flat 2D Indian comic illustration, bold black outlines, cel shading, warm colors",
+ "w": 1216,
+ "h": 704,
+ "items": [
+  {
+   "id": "D01",
+   "p": "long queue of Indian voters outside a school polling booth in the morning, men and women of all ages, sunlight",
+   "seed": 501
+  },
+  {
+   "id": "D02",
+   "p": "close-up of hands drawing boundary lines on a big paper map with a pencil and ruler on a wooden desk",
+   "seed": 502
+  },
+  {
+   "id": "D03",
+   "p": "aerial view of a dense crowded Indian city next to sparse green villages, a dotted line dividing them",
+   "seed": 503
+  },
+  {
+   "id": "D04",
+   "p": "split scene, left a man inside a huge dense crowd, right a man standing alone in an empty field, both holding one paper ballot",
+   "seed": 504
+  },
+  {
+   "id": "D05",
+   "p": "an elderly judge and two officials sitting at a long table covered with maps and files in a government hall",
+   "seed": 505
+  },
+  {
+   "id": "D06",
+   "p": "1970s India, a health worker talking to a young village couple with two small children outside a mud house, retro colors",
+   "seed": 506
+  },
+  {
+   "id": "D07",
+   "p": "two Indian families standing side by side, one with two children, one with four children, friendly, plain background",
+   "seed": 507
+  },
+  {
+   "id": "D08",
+   "p": "public meeting in a South Indian town, people holding blank placards, temple tower in the background",
+   "seed": 508
+  },
+  {
+   "id": "D09",
+   "p": "crowded north Indian small town market street full of young people, rickshaws, busy",
+   "seed": 509
+  },
+  {
+   "id": "D10",
+   "p": "census worker with a tablet and ID card at the door of an Indian family home, family answering, morning",
+   "seed": 510
+  },
+  {
+   "id": "D11",
+   "p": "group of Indian women legislators in sarees walking confidently into a grand parliament hall",
+   "seed": 511
+  },
+  {
+   "id": "D12",
+   "p": "grand semicircular parliament chamber with many rows of green seats, empty, sunlight from the ceiling",
+   "seed": 512
+  },
+  {
+   "id": "D13",
+   "p": "young Indian voter looking curiously at a large map of constituencies pinned on a public notice board",
+   "seed": 513
+  },
+  {
+   "id": "D14",
+   "p": "symbolic golden scales of justice balancing a small house on one side and a big crowd of people on the other",
+   "seed": 514
+  },
+  {
+   "id": "D15",
+   "p": "old dusty wall clock frozen next to a big map under glass in a dim archive room, cobwebs",
+   "seed": 515
+  },
+  {
+   "id": "D16",
+   "p": "heated debate in a parliament hall, many faceless politicians standing and gesturing, papers in the air",
+   "seed": 516
+  },
+  {
+   "id": "D17",
+   "p": "an elderly Indian village woman pressing a button on a voting machine inside a cardboard voting booth",
+   "seed": 517
+  },
+  {
+   "id": "D18",
+   "p": "huge crowd at a political rally seen from above, flags without symbols, evening light",
+   "seed": 518
+  },
+  {
+   "id": "D19",
+   "p": "public hearing in a town hall, officials at a table listening, a citizen speaking at a microphone, audience",
+   "seed": 519
+  },
+  {
+   "id": "D20",
+   "p": "young Indian woman reading a newspaper on a crowded local train, surprised expression",
+   "seed": 520
+  }
+ ]
+}
