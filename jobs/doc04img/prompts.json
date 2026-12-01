@@ -1,0 +1,232 @@
+{
+ "style": "flat 2D Indian comic illustration, bold black outlines, cel shading, warm colors",
+ "w": 1216,
+ "h": 704,
+ "items": [
+  {
+   "id": "I01",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt and green apron serving from small orange and teal food truck with serving window and striped awning, night street outside glass office park, string lights, people queueing, steam, wide shot",
+   "seed": 1
+  },
+  {
+   "id": "I02",
+   "p": "close-up, hands passing a burger box across a food truck counter to a customer holding a phone, warm night light",
+   "seed": 2
+  },
+  {
+   "id": "I03",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt and green apron alone inside food truck kitchen at night counting rupee notes, worried face, small lamp",
+   "seed": 3
+  },
+  {
+   "id": "I04",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt bored at a laptop in a grey office cubicle, fluorescent lights, coworkers behind",
+   "seed": 4
+  },
+  {
+   "id": "I05",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt cooking burgers in a small home kitchen, three happy friends tasting, thumbs up",
+   "seed": 5
+  },
+  {
+   "id": "I06",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt shocked in front of an empty shop with rolling shutter, landlord in white kurta counting on fingers",
+   "seed": 6
+  },
+  {
+   "id": "I07",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt dreaming on a rooftop at dusk, thought bubble showing a food truck, city skyline",
+   "seed": 7
+  },
+  {
+   "id": "I08",
+   "p": "small white food truck serving dosas in a green housing society courtyard, families queueing, morning light",
+   "seed": 8
+  },
+  {
+   "id": "I09",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt walking out of an office building carrying a cardboard box, smiling with relief, sunny day",
+   "seed": 9
+  },
+  {
+   "id": "I10",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt in a vehicle showroom looking at a row of small white mini trucks, salesman pointing",
+   "seed": 10
+  },
+  {
+   "id": "I11",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt and old mechanic inspecting a used white mini truck with open bonnet in a dusty used vehicle market",
+   "seed": 11
+  },
+  {
+   "id": "I12",
+   "p": "fabrication workshop, welders in masks cutting a big window into a small white mini truck, orange sparks flying",
+   "seed": 12
+  },
+  {
+   "id": "I13",
+   "p": "inside a compact food truck kitchen, steel counters, gas burners, flat griddle, fryer, small fridge, sink, exhaust hood",
+   "seed": 13
+  },
+  {
+   "id": "I14",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt painting a small mini truck orange and teal with a roller in a workshop, paint buckets",
+   "seed": 14
+  },
+  {
+   "id": "I15",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt signing loan papers across a desk from a bank officer in a small bank branch, calculator, files",
+   "seed": 15
+  },
+  {
+   "id": "I16",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt at a crowded government office counter holding a tall stack of files, clerk stamping papers, ceiling fan",
+   "seed": 16
+  },
+  {
+   "id": "I17",
+   "p": "inspector with clipboard checking small orange and teal food truck with serving window and striped awning in a vehicle registration office yard, Indian man with wavy black hair and thin moustache in mustard t-shirt waiting",
+   "seed": 17
+  },
+  {
+   "id": "I18",
+   "p": "tall red commercial gas cylinder next to a small domestic gas cylinder crossed out in red, food truck kitchen",
+   "seed": 18
+  },
+  {
+   "id": "I19",
+   "p": "old diesel generator puffing black smoke next to a street food stall at night, hazy polluted air",
+   "seed": 19
+  },
+  {
+   "id": "I20",
+   "p": "small orange and teal food truck with serving window and striped awning parked in sunlight with a small solar panel on its roof, clean blue sky",
+   "seed": 20
+  },
+  {
+   "id": "I21",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt confused beside small orange and teal food truck with serving window and striped awning on a busy road, traffic policeman blowing whistle and waving him away",
+   "seed": 21
+  },
+  {
+   "id": "I22",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt shaking hands with a security guard at the gate of a parking lot outside an IT office park",
+   "seed": 22
+  },
+  {
+   "id": "I23",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt at a table sketching a menu with drawings of burgers, rolls and fries, food on the table",
+   "seed": 23
+  },
+  {
+   "id": "I24",
+   "p": "exploded view of a burger, bun, patty, cheese, lettuce, tomato and sauce floating apart, paper box and napkin, plain background",
+   "seed": 24
+  },
+  {
+   "id": "I25",
+   "p": "young office worker happily biting a big burger beside a food truck at night, friends laughing, string lights",
+   "seed": 25
+  },
+  {
+   "id": "I26",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt and green apron and a young helper chopping vegetables and shaping patties in a small kitchen, morning sunlight",
+   "seed": 26
+  },
+  {
+   "id": "I27",
+   "p": "two young helpers loading crates of vegetables and buns into small orange and teal food truck with serving window and striped awning, morning street",
+   "seed": 27
+  },
+  {
+   "id": "I28",
+   "p": "small orange and teal food truck with serving window and striped awning driving in busy evening traffic with auto rickshaws and cars, glass towers, sunset",
+   "seed": 28
+  },
+  {
+   "id": "I29",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt and green apron opening the shutter of small orange and teal food truck with serving window and striped awning at dusk, warm string lights switching on",
+   "seed": 29
+  },
+  {
+   "id": "I30",
+   "p": "long queue of office workers with ID lanyards at small orange and teal food truck with serving window and striped awning at night, Indian man with wavy black hair and thin moustache in mustard t-shirt working fast at the grill",
+   "seed": 30
+  },
+  {
+   "id": "I31",
+   "p": "close-up, customer scanning a QR code stand with a smartphone at a food truck counter, burger box, night",
+   "seed": 31
+  },
+  {
+   "id": "I32",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt and green apron wiping the counter and closing the shutter of small orange and teal food truck with serving window and striped awning, late night, empty parking lot",
+   "seed": 32
+  },
+  {
+   "id": "I33",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt looking at a big wall calendar with many days ticked, inside a food truck",
+   "seed": 33
+  },
+  {
+   "id": "I34",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt and green apron exhausted leaning against small orange and teal food truck with serving window and striped awning late at night, sweaty forehead, empty street",
+   "seed": 34
+  },
+  {
+   "id": "I35",
+   "p": "heavy monsoon rain, flooded street, small orange and teal food truck with serving window and striped awning with shutter down, Indian man with wavy black hair and thin moustache in mustard t-shirt under a black umbrella, worried",
+   "seed": 35
+  },
+  {
+   "id": "I36",
+   "p": "small orange and teal food truck with serving window and striped awning broken down on the roadside, mechanic lying under it, Indian man with wavy black hair and thin moustache in mustard t-shirt holding his head, policeman writing a fine",
+   "seed": 36
+  },
+  {
+   "id": "I37",
+   "p": "small orange and teal food truck with serving window and striped awning decorated with marigold flowers at an Indian wedding at night, guests in colourful clothes, fairy lights, fireworks",
+   "seed": 37
+  },
+  {
+   "id": "I38",
+   "p": "busy food truck at a housing society Sunday event, families and children with plates, balloons, daytime",
+   "seed": 38
+  },
+  {
+   "id": "I39",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt looking at phone full of order notifications, delivery riders on scooters with bags waiting beside small orange and teal food truck with serving window and striped awning",
+   "seed": 39
+  },
+  {
+   "id": "I40",
+   "p": "municipal tow truck pulling away a small food truck from a road, vendors watching helplessly, officials, overcast",
+   "seed": 40
+  },
+  {
+   "id": "I41",
+   "p": "empty roadside spot at night with only two plastic tables left, young man looking shocked, street lamp",
+   "seed": 41
+  },
+  {
+   "id": "I42",
+   "p": "young helper walking away with a backpack, Indian man with wavy black hair and thin moustache in mustard t-shirt and green apron alone at a busy grill with a long queue, stressed",
+   "seed": 42
+  },
+  {
+   "id": "I43",
+   "p": "row of colourful food trucks at a highway toll plaza in Punjab at dusk, wheat fields, glowing pizza oven, families",
+   "seed": 43
+  },
+  {
+   "id": "I44",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt at a fork in the road, one path to a bright street of busy food trucks, other to a dark rainy empty street",
+   "seed": 44
+  },
+  {
+   "id": "I45",
+   "p": "Indian man with wavy black hair and thin moustache in mustard t-shirt and green apron smiling with customers outside small orange and teal food truck with serving window and striped awning at night, second white mini truck being built in a workshop behind",
+   "seed": 45
+  }
+ ]
+}
