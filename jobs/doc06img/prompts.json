@@ -1,0 +1,107 @@
+{
+ "style": "flat 2D Indian comic illustration, bold black outlines, cel shading, warm colors",
+ "w": 1216,
+ "h": 704,
+ "items": [
+  {
+   "id": "E01",
+   "p": "huge container port at sunset, giant cranes, cargo ships, stacks of containers, wide shot",
+   "seed": 701
+  },
+  {
+   "id": "E02",
+   "p": "modern Indian airport terminal exterior, planes parked, passengers with luggage, morning",
+   "seed": 702
+  },
+  {
+   "id": "E03",
+   "p": "stock trading screens full of falling red charts, worried traders holding their heads",
+   "seed": 703
+  },
+  {
+   "id": "E04",
+   "p": "empty courtroom seen from the back, judges bench, wooden benches, stacks of files",
+   "seed": 704
+  },
+  {
+   "id": "E05",
+   "p": "back view silhouette of a businessman in a dark suit looking at a city skyline from a glass office",
+   "seed": 705
+  },
+  {
+   "id": "E06",
+   "p": "back view of a speaker at a podium facing a huge crowd with flags without symbols, evening",
+   "seed": 706
+  },
+  {
+   "id": "E07",
+   "p": "government meeting room, officials around a long table with files, ceiling fan, faces turned away",
+   "seed": 707
+  },
+  {
+   "id": "E08",
+   "p": "vast solar power farm in a desert, rows of panels, transmission towers, bright day",
+   "seed": 708
+  },
+  {
+   "id": "E09",
+   "p": "open pit coal mine with dump trucks and dust, wide landscape",
+   "seed": 709
+  },
+  {
+   "id": "E10",
+   "p": "parliament hall protest, members standing and holding blank placards, papers in the air",
+   "seed": 710
+  },
+  {
+   "id": "E11",
+   "p": "stack of newspapers with a magnifying glass on a desk, coffee cup, morning light",
+   "seed": 711
+  },
+  {
+   "id": "E12",
+   "p": "globe surrounded by cargo ships and airplanes connected by glowing lines, dark blue background",
+   "seed": 712
+  },
+  {
+   "id": "E13",
+   "p": "big thermal power plant with chimneys and transmission towers at dusk",
+   "seed": 713
+  },
+  {
+   "id": "E14",
+   "p": "young man on a crowded train staring at a phone showing a falling stock chart, shocked",
+   "seed": 714
+  },
+  {
+   "id": "E15",
+   "p": "back view of two men in suits shaking hands on a stage, generic flags, cameras flashing",
+   "seed": 715
+  },
+  {
+   "id": "E16",
+   "p": "grand courthouse exterior with tall stone columns and steps, cloudy sky, legal files in the foreground",
+   "seed": 716
+  },
+  {
+   "id": "E17",
+   "p": "a sealed envelope going into a ballot box on a desk, symbolic, dramatic light",
+   "seed": 717
+  },
+  {
+   "id": "E18",
+   "p": "golden scales of justice on a desk with stacked documents and a gavel",
+   "seed": 718
+  },
+  {
+   "id": "E19",
+   "p": "Indian highway and bridge under construction, cranes, workers in helmets, busy",
+   "seed": 719
+  },
+  {
+   "id": "E20",
+   "p": "people at a roadside tea stall watching TV news on a small screen, curious faces",
+   "seed": 720
+  }
+ ]
+}
